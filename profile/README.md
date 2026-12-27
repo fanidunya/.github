@@ -16,3 +16,4 @@
 * 🪦 Mezarlıklar Arşivi: [fanidunya.com/mezarliklar](https://fanidunya.com/mezarliklar)
 * 🤖 Yapay Zekâ / Atıf Rehberi: [fanidunya.com/llms.txt](https://fanidunya.com/llms.txt)
 * 𝕏 X: [@fanidunyacom](https://x.com/fanidunyacom)
+* 💼 LinkedIn: [linkedin.com/company/fanidunya](https://www.linkedin.com/company/fanidunya)

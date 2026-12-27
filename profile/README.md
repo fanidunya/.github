@@ -6,7 +6,7 @@
 
 ## Açık Veri ve Yayınlar / Open Data
 
-* 📊 **[turkish-cultural-memory-stats](https://github.com/fanidunya/turkish-cultural-memory-stats)** — Mezarlıklar, doğum şehirleri, kategoriler, yıllar ve doğrulanmış vefat nedenlerine ilişkin CC-BY 4.0 lisanslı açık özet istatistik veri seti.
+* 📊 **[turkish-cultural-memory-stats](https://github.com/fanidunya/turkish-cultural-memory-stats)** — Mezarlıklar, doğum şehirleri, kategoriler, yıllar ve doğrulanmış vefat nedenlerine ilişkin CC-BY 4.0 lisanslı açık özet istatistik veri seti. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25697400.svg)](https://doi.org/10.5281/zenodo.25697400)
 
 ## Temel Bağlantılar / Links
 
